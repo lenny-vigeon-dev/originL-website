@@ -29,7 +29,7 @@
     },
     {
       content:
-        "TOP ! je recommande. On m'a conseillé les services de Laëtitia et je ne regrette pas. Très douce, a l'écoute, Laëtitia a su instauré un climat de confiance.",
+        "TOP ! je recommande. On m’a conseillé les services de Laëtitia et je ne regrette pas. Très douce, a l’écoute, Laëtitia a su instauré un climat de confiance.",
       author: 'Sandrine Ferreira'
     }
   ];
@@ -51,6 +51,15 @@
   });
 </script>
 
+<svelte:head>
+  <title>Réflexologie à Bussy-Saint-Georges — Laetitia Rizzello</title>
+
+  <meta
+    name="description"
+    content="Laetitia Rizzello vous accueille à Bussy-Saint-Georges pour des séances de réflexologie et de massage adaptées à vos attentes."
+  />
+</svelte:head>
+
 <div bind:this={scrollContainer} class="parallax-container relative h-full overflow-x-hidden overflow-y-auto">
   <div class="parallax-layer pointer-events-none relative z-0">
     <SmartImg
@@ -62,7 +71,7 @@
   </div>
 
   <div
-    data-fade-in class="absolute top-1/2 left-1/2 z-20 -translate-x-1/2 -translate-y-1/2 text-center text-[2rem] text-white"
+    data-fade-in class="intro-text absolute top-1/2 left-1/2 z-20 -translate-x-1/2 -translate-y-1/2 text-center text-[2rem] text-white"
   >
     <h1 class="text-[3rem] text-[var(--color1)] min-[801px]:text-[5rem]">
       Laetitia Rizzello
@@ -101,7 +110,7 @@
             à différentes techniques naturelles dont la réflexologie fait partie.
             <br /><br />
             A l’aube de mes 50 ans, après plus de 30 ans en tant que salariée,
-            j'ai donc décidé de concrétiser ma passion pour le bien-être.
+            j’ai donc décidé de concrétiser ma passion pour le bien-être.
             <br /><br />
             Je souhaite désormais accompagner mes futurs clients pour les aider
             à retrouver un mieux-être au quotidien.
@@ -162,6 +171,12 @@
   }
 
   .page-content {
+    transform: translateZ(0);
+  }
+
+  /* Calque dédié : sans lui, le texte réapparaît en retard
+     quand on revient en haut de la page. */
+  .intro-text {
     transform: translateZ(0);
   }
 

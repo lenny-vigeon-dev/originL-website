@@ -25,7 +25,7 @@
 
 <nav class="hidden pr-4 min-[1051px]:block" aria-label="Navigation principale">
   <ul class="m-0 flex list-none items-center gap-8 p-0">
-    {#each Object.entries(nav_elements) as [label, destination]}
+    {#each Object.entries(nav_elements) as [label, destination] (label)}
       <li class="group relative list-none">
         {#if typeof destination === 'string'}
           <a
@@ -46,7 +46,7 @@
           <ul
             class="invisible absolute top-full z-50 m-0 w-40 list-none overflow-hidden rounded-[0.4em] bg-[var(--color1)] p-0 opacity-0 transition-opacity duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"
           >
-            {#each Object.entries(destination) as [subLabel, href]}
+            {#each Object.entries(destination) as [subLabel, href] (subLabel)}
               <li class="list-none">
                 <a
                   {href}

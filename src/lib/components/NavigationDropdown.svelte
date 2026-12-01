@@ -20,14 +20,14 @@
         <StylisedA href="/reservation">Prendre rendez vous</StylisedA>
       </li>
 
-      {#each Object.entries(nav_elements) as [label, destination]}
+      {#each Object.entries(nav_elements) as [label, destination] (label)}
         <li class="list-none">
           {#if typeof destination === 'string'}
             <a href={destination} onclick={() => (menuOpen = false)}>{label}</a>
           {:else}
             <p class="mb-4">{label}</p>
             <ul class="flex flex-col gap-4">
-              {#each Object.entries(destination) as [subLabel, href]}
+              {#each Object.entries(destination) as [subLabel, href] (subLabel)}
                 <li>
                   <a {href} onclick={() => (menuOpen = false)}>{subLabel}</a>
                 </li>

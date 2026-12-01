@@ -20,7 +20,7 @@
   imageAlt={practice.imageAlt}
   ctaHref={null}
 >
-  {#each practice.introduction as paragraph}
+  {#each practice.introduction as paragraph, i (i)}
     <p>{paragraph}</p>
   {/each}
 </InfoPageSection>
@@ -35,7 +35,7 @@
       <div
         class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_p+p]:mt-6"
       >
-        {#each practice.session as paragraph}
+        {#each practice.session as paragraph, i (i)}
           <p>{paragraph}</p>
         {/each}
       </div>

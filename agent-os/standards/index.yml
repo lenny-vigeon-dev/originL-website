@@ -1,0 +1,31 @@
+# Agent OS Standards Index
+
+api:
+  endpoint-guards:
+    description: Required guard order for public POST endpoints
+  env-and-logging:
+    description: Private env secrets; safe client errors; no user data in logs
+  response-shape:
+    description: API JSON shape, { success } or { message } + status
+
+css:
+  breakpoints:
+    description: Mobile-first breakpoints, min-[801px] and min-[1001px]
+  tailwind-tokens:
+    description: Tailwind utilities with --colorN / --font-* theme tokens
+
+global:
+  french-copy:
+    description: French user-facing copy rules (’, vous, (e)); code in English
+
+routing:
+  data-driven-slugs:
+    description: Practices via /practices/[[slug]] from data; 404 on lookup miss
+  page-head:
+    description: Required <svelte:head> title/description format per page
+
+svelte:
+  keyed-each:
+    description: Always key {#each}; key priority id > unique field > index
+  runes:
+    description: Svelte 5 runes, Props interface, optional Snippet children

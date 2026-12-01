@@ -59,7 +59,7 @@
       class="flex w-full pb-8 transition-transform duration-500 motion-reduce:transition-none"
       style:transform={`translateX(-${currentIndex * 100}%)`}
     >
-      {#each reviews as review, index}
+      {#each reviews as review, index (review.author)}
         <div
           class="box-border flex min-w-full flex-col items-center justify-center p-5 text-center"
           aria-hidden={reviews.length > 1 && currentIndex !== index}
