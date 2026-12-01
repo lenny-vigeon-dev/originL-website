@@ -1,23 +1,17 @@
 import { error } from '@sveltejs/kit';
-import type { PageLoad } from './$types';
 import { practiceInformation } from '$lib/data/practice-information';
+import type { PageLoad } from './$types';
 
-export const load = (({ params }) => {
-  if (!params.slug) {
-    return {
-      practice: null
-    };
-  }
+export const load: PageLoad = ({ params }) => {
+  const slug = params.slug ?? 'plantaire';
 
   const practice = practiceInformation.find(
-    (item) => item.id === params.slug
+    (item) => item.id === slug
   );
 
   if (!practice) {
-    error(404, 'Cette pratique est introuvable.');
+    error(404, 'Cette pratique n’existe pas.');
   }
 
-  return {
-    practice
-  };
-}) satisfies PageLoad;
+  return { practice };
+};
