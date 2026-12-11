@@ -1,5 +1,7 @@
 <script lang="ts">
   import type { PracticeInformation } from '$lib/data/practice-information';
+  import PricingIntro from '$lib/components/pricing/PricingIntro.svelte';
+  import PersonalizedBooking from '$lib/components/pricing/PersonalizedBooking.svelte';
 
   interface Props {
     practices: readonly PracticeInformation[];
@@ -32,22 +34,6 @@
         comprendre ce que je vous propose.
       </p>
     </header>
-
-    <aside
-      class="mt-10 rounded-[20px] border border-[var(--color2)] bg-[var(--color5)] p-6 min-[901px]:p-8"
-    >
-      <h2
-        class="m-0 font-[family-name:var(--font-title)] text-[1.75rem] leading-tight font-bold text-[var(--color4)]"
-      >
-        Vous ne savez pas quelle pratique choisir ?
-      </h2>
-
-      <p class="mt-4 text-xl leading-relaxed text-[var(--color4)]">
-        Vous n’avez pas besoin de le décider avant de venir.
-        Nous prenons le temps d’échanger sur vos attentes,
-        puis nous choisissons ensemble le déroulement de la séance.
-      </p>
-    </aside>
 
     <div
       class="mt-10 grid grid-cols-1 items-stretch gap-6 min-[801px]:grid-cols-2 min-[1401px]:grid-cols-3"
@@ -88,6 +74,12 @@
           </div>
         </a>
       {/each}
+    </div>
+
+    <div class="mt-14 border-t border-[var(--color2)] pt-12 min-[901px]:mt-16 min-[901px]:pt-16">
+      <PricingIntro>
+        <PersonalizedBooking compact />
+      </PricingIntro>
     </div>
 
     <footer

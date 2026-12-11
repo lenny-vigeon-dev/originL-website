@@ -1,14 +1,13 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import Practices from '$lib/components/Practices.svelte';
-  import Title from '$lib/components/Title.svelte';
-  import Tile from '$lib/components/Tile.svelte';
-  import ContactInfo from '$lib/components/ContactInfo.svelte';
-  import PicText2 from '$lib/components/PicText2.svelte';
-  import Footer from '$lib/components/Footer.svelte';
-  import ReviewBloc from '$lib/components/ReviewBloc.svelte';
-  import StylisedA from '$lib/components/StylisedA.svelte';
-  import SmartImg from '$lib/components/SmartImg.svelte';
+  import Title from '$lib/components/ui/Title.svelte';
+  import Tile from '$lib/components/ui/Tile.svelte';
+  import ContactInfo from '$lib/components/contact/ContactInfo.svelte';
+  import AboutJourney from '$lib/components/about/AboutJourney.svelte';
+  import Footer from '$lib/components/layout/Footer.svelte';
+  import ReviewBloc from '$lib/components/about/ReviewBloc.svelte';
+  import StylisedA from '$lib/components/ui/StylisedA.svelte';
+  import SmartImg from '$lib/components/ui/SmartImg.svelte';
   import { addOnScreenTrigger } from '$lib/fadein';
   import { jsScrollControl } from '$lib/scrollControl';
 
@@ -29,7 +28,7 @@
     },
     {
       content:
-        "TOP ! je recommande. On m’a conseillé les services de Laëtitia et je ne regrette pas. Très douce, a l’écoute, Laëtitia a su instauré un climat de confiance.",
+        "TOP ! je recommande. On m’a conseillé les services de Laetitia et je ne regrette pas. Très douce, a l’écoute, Laëtitia a su instauré un climat de confiance.",
       author: 'Sandrine Ferreira'
     }
   ];
@@ -83,43 +82,11 @@
   </div>
 
   <div class="page-content relative z-10 bg-[var(--color1)]">
-    <Practices />
-
-    <PicText2
-      left={true}
-      img_path="laetitia.jpg"
-      img_alt="Laetitia Rizzello"
-      background_color_img="var(--color5)"
-    >
-      <div data-fade-in>
-        <Title title="Qui suis-je ?" position="center">
-          <p class="pb-[1em]">
-            Depuis aussi loin que je me souvienne,
-            j’ai toujours ressenti beaucoup d’empathie envers les personnes
-            et les êtres vivants en général.
-            <br /><br />
-            Plus je me suis intéressée à la psychologie puis aux méthodes naturelles
-            car j’ai toujours eu plaisir à prendre soin de mon entourage.
-            J’accorde beaucoup d’importance à l’équilibre en général;
-            aussi bien sur le plan physique,
-            physiologique que psychologique : manger équilibré,
-            pratiquer une activité physique régulière ou encore prendre un temps pour soi.
-            <br /><br />
-            L’importance que j’attache au bienêtre en général,
-            mêlé à mon expérience personnelle, m’ont amené à m’intéresser
-            à différentes techniques naturelles dont la réflexologie fait partie.
-            <br /><br />
-            A l’aube de mes 50 ans, après plus de 30 ans en tant que salariée,
-            j’ai donc décidé de concrétiser ma passion pour le bien-être.
-            <br /><br />
-            Je souhaite désormais accompagner mes futurs clients pour les aider
-            à retrouver un mieux-être au quotidien.
-          </p>
-
-          <StylisedA href="/about">Lire plus</StylisedA>
-        </Title>
-      </div>
-    </PicText2>
+    <div data-fade-in>
+      <AboutJourney title="Qui suis-je ?">
+        <StylisedA href="/about">Lire plus</StylisedA>
+      </AboutJourney>
+    </div>
 
     <ReviewBloc {reviews} />
 

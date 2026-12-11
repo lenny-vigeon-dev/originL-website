@@ -1,9 +1,7 @@
 <script lang="ts">
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
-  import PricingIntro from '$lib/components/PricingIntro.svelte';
-  import PersonalizedBooking from '$lib/components/PersonalizedBooking.svelte';
-  import PricingOfferCard from '$lib/components/PricingOfferCard.svelte';
-  import SendMail from '$lib/components/SendMail.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
+  import PricingOfferCard from '$lib/components/pricing/PricingOfferCard.svelte';
+  import SendMail from '$lib/components/contact/SendMail.svelte';
   import { pricingOffers } from '$lib/data/pricing-offers';
 </script>
 
@@ -21,25 +19,26 @@
     class="box-border w-full bg-[var(--color1)] px-6 py-12 min-[801px]:px-12 min-[801px]:py-16"
   >
     <div class="mx-auto w-full max-w-[1400px]">
-      <PricingIntro>
-        <PersonalizedBooking compact />
-      </PricingIntro>
-
-      <section
-        class="mt-14 min-[801px]:mt-16"
-        aria-labelledby="pricing-offers-title"
-      >
-        <header class="mx-auto mb-8 max-w-[850px] text-center">
-          <h2
-            id="pricing-offers-title"
-            class="m-0 font-[family-name:var(--font-title)] text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-bold text-[var(--color4)]"
+      <section aria-labelledby="pricing-offers-title">
+        <header class="mx-auto mb-10 max-w-[850px] text-center">
+          <p
+            class="m-0 mb-4 text-base tracking-[0.12em] text-[var(--color4)] uppercase"
           >
-            Choisissez votre rythme
-          </h2>
+            Séances et forfaits
+          </p>
 
-          <p class="mt-4 text-xl leading-relaxed text-[var(--color4)]">
+          <h1
+            id="pricing-offers-title"
+            class="m-0 font-[family-name:var(--font-title)] text-[clamp(2.25rem,4vw,3.5rem)] leading-[1.15] font-bold text-[var(--color4)]"
+          >
+            Tarifs
+          </h1>
+
+          <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
             Une séance ponctuelle, un parcours de plusieurs rendez-vous
-            ou un moment régulier : nous pouvons en discuter ensemble.
+            ou un moment régulier : choisissez la formule qui vous convient.
+            <a href="/practices" class="text-[length:inherit] underline underline-offset-4">Découvrez le déroulement d’une séance</a>
+            dans la page « Mes pratiques ».
           </p>
         </header>
 

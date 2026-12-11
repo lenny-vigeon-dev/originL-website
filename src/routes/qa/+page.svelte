@@ -1,7 +1,7 @@
 <script lang="ts">
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
-  import FAQAccordion from '$lib/components/FAQAccordion.svelte';
-  import SendMail from '$lib/components/SendMail.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
+  import FAQAccordion from '$lib/components/faq/FAQAccordion.svelte';
+  import SendMail from '$lib/components/contact/SendMail.svelte';
 </script>
 
 <svelte:head>

@@ -22,14 +22,14 @@
       <p
         class="m-0 mb-4 text-base tracking-[0.12em] text-[var(--color4)] uppercase"
       >
-        Séances et accompagnements
+        Déroulement d’une séance
       </p>
 
-      <h1
+      <h2
         class="m-0 font-[family-name:var(--font-title)] text-[clamp(2rem,4vw,3.25rem)] leading-[1.2] font-bold text-[var(--color4)]"
       >
         Un accompagnement à votre rythme
-      </h1>
+      </h2>
 
       <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
         Chaque séance commence par un échange.

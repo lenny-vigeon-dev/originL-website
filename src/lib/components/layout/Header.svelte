@@ -1,7 +1,7 @@
 <script lang="ts">
   import logo from '$lib/images/logo.svg';
-  import Navigation from '$lib/components/Navigation.svelte';
-  import NavigationDropdown from '$lib/components/NavigationDropdown.svelte';
+  import Navigation from '$lib/components/layout/Navigation.svelte';
+  import NavigationDropdown from '$lib/components/layout/NavigationDropdown.svelte';
   import { NAV_ELEM } from '$lib/consts';
 
   let menuOpen = $state(false);

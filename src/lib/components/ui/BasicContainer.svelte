@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
-  import Footer from '$lib/components/Footer.svelte';
+  import Footer from '$lib/components/layout/Footer.svelte';
 
   interface Props {
     children?: Snippet;

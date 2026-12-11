@@ -18,7 +18,8 @@ export interface PracticeInformation {
   image: string;
   imageAlt: string;
   introduction: readonly string[];
-  session: readonly string[];
+  /** Informations générales sur la pratique telle qu’elle est intégrée à une séance personnalisée. */
+  inSession: readonly string[];
   pricingTitle: string;
   description: string;
   price: number;
@@ -45,10 +46,10 @@ export const practiceInformation: readonly [
       'Elle induit une relaxation profonde et permettrait ainsi de réduire les effets de l’anxiété.',
       'Elle s’intègre également très bien dans les approches visant à aider les personnes qui éprouvent des tensions importantes.'
     ],
-    session: [
-      'Vous serez installé(e) confortablement sur ma table de massage, avec un coussin sous la tête et les genoux. Une couverture sera à votre disposition pour vous assurer un confort optimal.',
-      'Pendant la séance, j’appliquerai la méthode de réflexologie en identifiant avec vous les zones les plus sensibles, en lien avec les échanges que nous aurons eus au préalable.',
-      'Les gestes et les pressions seront adaptés à votre ressenti tout au long de la séance.'
+    inSession: [
+      'La réflexologie plantaire se pratique pieds nus, allongé(e) sur la table de massage, avec un coussin sous la tête et les genoux et une couverture à disposition.',
+      'Elle est réalisée à mains nues, par des pressions sur les points et zones réflexes de l’ensemble du pied. Les zones travaillées sont choisies en fonction de nos échanges et des sensibilités repérées.',
+      'Selon vos besoins, elle peut occuper toute la séance ou être associée à d’autres pratiques. Les pressions sont toujours adaptées à votre ressenti.'
     ],
     pricingTitle: 'Séance de réflexologie plantaire',
     description:
@@ -84,10 +85,10 @@ export const practiceInformation: readonly [
       'Comme pour le pied, les différentes parties du corps se retrouvent également en correspondance sur l’ensemble de la main. La réflexologie palmaire consiste en la stimulation de points et zones réflexes situés sur la main.',
       'La réflexologie palmaire s’intègre parfaitement dans l’accompagnement de personnes âgées ou d’enfants.'
     ],
-    session: [
-      'La séance débute par un échange afin de comprendre vos attentes et de vous proposer un accompagnement adapté. Vous serez ensuite installé(e) confortablement, les mains accessibles et les bras soutenus.',
-      'Je procéderai à la stimulation des points et zones réflexes des mains. Les pressions seront adaptées à votre sensibilité et à votre confort.',
-      'Vous pourrez me faire part de vos sensations tout au long de la séance. Un temps d’échange permettra ensuite de recueillir votre ressenti.'
+    inSession: [
+      'La réflexologie palmaire se pratique les mains accessibles et les bras soutenus. Il suffit de retirer bagues, bracelets ou montre si nécessaire.',
+      'Elle est réalisée à mains nues, par des pressions sur les points et zones réflexes des mains, adaptées à votre sensibilité.',
+      'Facile d’accès, elle s’associe aisément à d’autres pratiques au cours d’une même séance, ou peut remplacer la réflexologie plantaire lorsque les pieds ne peuvent pas être travaillés.'
     ],
     pricingTitle: 'Séance de réflexologie palmaire',
     description:
@@ -124,10 +125,10 @@ export const practiceInformation: readonly [
       'Elle se pratique à l’aide d’un stylet à bout rond et sans aiguille : il ne s’agit pas d’acupuncture.',
       'Cette pratique s’inscrit dans une démarche de détente et de bien-être. Des gestes d’autostimulation peuvent être expliqués lors de la séance.'
     ],
-    session: [
-      'La séance commence par un échange autour de vos attentes et de votre ressenti. Vous serez ensuite installé(e) confortablement, les oreilles accessibles.',
-      'À l’aide d’un stylet à bout rond, je procéderai à la stimulation des points et zones réflexes de l’oreille. La pression sera adaptée à votre sensibilité.',
-      'Nous terminerons par un échange sur vos sensations. Si cela est adapté, je pourrai vous expliquer des gestes simples d’autostimulation à reproduire chez vous.'
+    inSession: [
+      'La réflexologie auriculaire se pratique les oreilles dégagées. Pensez à retirer vos boucles d’oreilles et, si besoin, à attacher vos cheveux.',
+      'Elle est réalisée à l’aide d’un stylet à bout rond, sans aiguille, sur les points et zones réflexes de l’oreille. La pression est adaptée à votre sensibilité.',
+      'Courte et précise, elle vient souvent compléter d’autres pratiques au cours d’une séance. Lorsque c’est adapté, des gestes simples d’autostimulation peuvent vous être expliqués pour les reproduire chez vous.'
     ],
     pricingTitle: 'Séance de réflexologie auriculaire',
     description:
@@ -164,10 +165,10 @@ export const practiceInformation: readonly [
       'Elle se pratique généralement à l’aide d’un stylet, un instrument à bout rond, mais il est possible d’alterner avec des techniques manuelles.',
       'Cette pratique repose sur une stimulation sensorielle du visage et s’inscrit dans une démarche de détente et de bien-être.'
     ],
-    session: [
-      'Nous commencerons par un échange afin de connaître vos attentes et les éventuelles sensibilités de votre visage. Vous serez installé(e) confortablement sur ma table de massage, avec un coussin sous la tête et les genoux.',
-      'Je procéderai à la stimulation des zones du visage à l’aide d’un stylet à bout rond et, selon la séance, de techniques manuelles. Les gestes seront adaptés à votre sensibilité.',
-      'Un temps de repos et d’échange vous permettra ensuite de partager votre ressenti avant de terminer la séance.'
+    inSession: [
+      'La réflexologie faciale se pratique allongé(e) sur la table de massage, le visage démaquillé de préférence.',
+      'Elle est réalisée à l’aide d’un stylet à bout rond, en alternance possible avec des techniques manuelles. Les gestes sont adaptés à votre sensibilité.',
+      'Elle peut être pratiquée seule ou associée à d’autres pratiques au cours d’une même séance. Toute irritation, sensibilité ou intervention récente sur le visage doit être signalée au préalable.'
     ],
     pricingTitle: 'Séance de réflexologie faciale',
     description:
@@ -204,10 +205,10 @@ export const practiceInformation: readonly [
       'Ces massages s’adressent notamment aux personnes qui ne souhaitent pas recevoir un massage corporel.',
       'Les gestes sont adaptés à votre confort pour vous proposer une parenthèse de relaxation, centrée sur les zones massées.'
     ],
-    session: [
-      'Nous prendrons d’abord un temps d’échange pour définir vos attentes et choisir la zone à masser : les pieds ou les mains.',
-      'Vous serez installé(e) confortablement sur ma table de massage, avec des coussins pour soutenir votre position. Une couverture sera à votre disposition. Seules les zones massées devront être découvertes.',
-      'Je réaliserai ensuite des gestes adaptés à votre sensibilité. Vous pourrez m’indiquer à tout moment si vous préférez une pression plus douce. La séance se terminera par un temps de repos et d’échange.'
+    inSession: [
+      'Le massage se pratique sur les pieds ou sur les mains, selon votre préférence. Seules les zones massées sont découvertes, vous restez habillé(e).',
+      'Il repose sur des gestes enveloppants de détente, sans recherche de points réflexes. La pression est ajustée à votre confort.',
+      'Il peut être proposé seul, comme une parenthèse de relaxation, ou venir compléter une séance de réflexologie.'
     ],
     pricingTitle: 'Massage plantaire ou palmaire « Bien-être »',
     description:
@@ -247,12 +248,12 @@ export const practiceInformation: readonly [
       'Cette prestation s’adresse aux personnes qui souhaitent prendre un temps pour elles, avec une séance plus courte centrée sur le visage.'
     ],
 
-    session: [
-      'Avant de commencer, nous prenons un moment pour échanger sur vos attentes et les éventuelles sensibilités de votre visage.',
+    inSession: [
+      'La tonification du visage se pratique allongé(e) sur la table de massage, le visage démaquillé de préférence.',
 
-      'Vous serez installé(e) confortablement sur la table de massage, avec un coussin sous la tête et une couverture à votre disposition.',
+      'Elle associe des gestes de stimulation et de détente du visage, dont l’intensité est ajustée à votre ressenti.',
 
-      'La séance est consacrée au visage. Les gestes et leur intensité sont ajustés à votre ressenti : vous pouvez me signaler une gêne ou demander une pause à tout moment.'
+      'Elle peut faire l’objet d’une séance courte dédiée, ou être intégrée à une séance associant d’autres pratiques. Toute sensibilité du visage doit être signalée au préalable.'
     ],
 
     pricingTitle: 'Séance de tonification du visage',

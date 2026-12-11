@@ -1,8 +1,8 @@
 <script lang="ts">
-  import Tile from '$lib/components/Tile.svelte';
-  import Title from '$lib/components/Title.svelte';
-  import ContactInfo from '$lib/components/ContactInfo.svelte';
-  import SendMail from '$lib/components/SendMail.svelte';
+  import Tile from '$lib/components/ui/Tile.svelte';
+  import Title from '$lib/components/ui/Title.svelte';
+  import ContactInfo from '$lib/components/contact/ContactInfo.svelte';
+  import SendMail from '$lib/components/contact/SendMail.svelte';
 
   interface Props {
     title?: string;
@@ -10,14 +10,16 @@
     phoneNumber?: string;
     email?: string;
     openingHours?: string;
+    bgColor?: string;
   }
 
   let {
     title = 'Contact et accès',
     address = '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600',
-    phoneNumber = '+33 6 11 26 62 58',
+    phoneNumber = '+33 7 87 42 93 12',
     email = 'reflexo.lr@gmail.com',
-    openingHours = 'Le samedi de 9 heures à 17 heures'
+    openingHours = 'Le samedi de 9 heures à 17 heures',
+    bgColor = 'var(--color5)'
   }: Props = $props();
 
   let phoneHref = $derived(
@@ -29,7 +31,7 @@
   );
 </script>
 
-<Tile bg_color="var(--color5)">
+<Tile bg_color={bgColor}>
   <div
     class="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-start gap-10 min-[1001px]:grid-cols-2 min-[1001px]:gap-12"
   >

@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { PageData } from './$types';
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
 
   interface Props {
     data: PageData;

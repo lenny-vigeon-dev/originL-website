@@ -1,10 +1,10 @@
 <script lang="ts">
   import type { PageData } from './$types';
   import { practiceInformation } from '$lib/data/practice-information';
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
-  import PracticeSidebar from '$lib/components/PracticeSidebar.svelte';
-  import PracticeContent from '$lib/components/PracticeContent.svelte';
-  import PracticesOverview from '$lib/components/PracticesOverview.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
+  import PracticeSidebar from '$lib/components/practices/PracticeSidebar.svelte';
+  import PracticeContent from '$lib/components/practices/PracticeContent.svelte';
+  import PracticesOverview from '$lib/components/practices/PracticesOverview.svelte';
 
   interface Props {
     data: PageData;

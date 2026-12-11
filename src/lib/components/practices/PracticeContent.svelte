@@ -1,11 +1,11 @@
 <script lang="ts">
   import type { PracticeInformation } from '$lib/data/practice-information';
-  import InfoPageSection from '$lib/components/InfoPageSection.svelte';
-  import PricePicText from '$lib/components/PricePicText.svelte';
-  import InfoPageQA from '$lib/components/InfoPageQA.svelte';
-  import QAQuestion from '$lib/components/QAQuestion.svelte';
-  import Tile from '$lib/components/Tile.svelte';
-  import Title from '$lib/components/Title.svelte';
+  import InfoPageSection from '$lib/components/practices/InfoPageSection.svelte';
+  import PricePicText from '$lib/components/pricing/PricePicText.svelte';
+  import InfoPageQA from '$lib/components/practices/InfoPageQA.svelte';
+  import QAQuestion from '$lib/components/faq/QAQuestion.svelte';
+  import Tile from '$lib/components/ui/Tile.svelte';
+  import Title from '$lib/components/ui/Title.svelte';
 
   interface Props {
     practice: PracticeInformation;
@@ -31,11 +31,11 @@
     img_path="/salle_reflexo.jpg"
     img_alt="Salle de consultation"
   >
-    <Title title="Déroulé d’une séance :" position="center">
+    <Title title="Cette pratique en séance :" position="center">
       <div
         class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_p+p]:mt-6"
       >
-        {#each practice.session as paragraph, i (i)}
+        {#each practice.inSession as paragraph, i (i)}
           <p>{paragraph}</p>
         {/each}
       </div>

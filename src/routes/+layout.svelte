@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
-  import Header from '$lib/components/Header.svelte';
-  import CookieModal from '$lib/components/CookieModal.svelte';
+  import Header from '$lib/components/layout/Header.svelte';
+  import CookieModal from '$lib/components/layout/CookieModal.svelte';
   import '$lib/styles.css';
 
   interface Props {

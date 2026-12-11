@@ -1,16 +1,16 @@
 <script lang="ts">
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
-  import Calendly from '$lib/components/Calendly.svelte';
-  import Tile from '$lib/components/Tile.svelte';
-  import Title from '$lib/components/Title.svelte';
-  import ContactInfo from '$lib/components/ContactInfo.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
+  import Calendly from '$lib/components/contact/Calendly.svelte';
+  import Tile from '$lib/components/ui/Tile.svelte';
+  import Title from '$lib/components/ui/Title.svelte';
+  import ContactInfo from '$lib/components/contact/ContactInfo.svelte';
 
   const calendlyUrl =
     'https://calendly.com/jpj220603/30min?background_color=f0e4c6&text_color=756436&primary_color=a6935f';
 
   const address =
     '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600';
-  const phoneNumber = '+33 6 11 26 62 58';
+  const phoneNumber = '+33 7 87 42 93 12';
   const email = 'reflexo.lr@gmail.com';
   const openingHours = 'Le samedi de 9 heures à 17 heures';
 

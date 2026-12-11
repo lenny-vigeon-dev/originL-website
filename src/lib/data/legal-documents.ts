@@ -13,27 +13,21 @@ export const legalDocuments: readonly LegalDocument[] = [
     title: 'Conditions générales d’utilisation',
     description:
       'Consultez les conditions générales d’utilisation du site de Laetitia Rizzello.',
-    updatedAt: '2026-12-01'
+    updatedAt: '2026-12-06'
   },
   {
     slug: 'cgv',
     title: 'Conditions générales de vente',
     description:
       'Consultez les conditions générales de vente des prestations de Laetitia Rizzello.',
-    updatedAt: '2026-12-01'
+    updatedAt: '2024-08-26'
   },
-  {
-    slug: 'mentions-legales',
-    title: 'Mentions légales',
-    description:
-      'Consultez les mentions légales du site de Laetitia Rizzello.',
-    updatedAt: '2026-12-01'
-  },
+  // TODO: remettre les mentions légales (mentions-legales.md) une fois complétées.
   {
     slug: 'confidentialite',
     title: 'Politique de confidentialité',
     description:
       'Découvrez comment sont traitées les données personnelles transmises via le site de Laetitia Rizzello.',
-    updatedAt: '2026-12-01'
+    updatedAt: '2026-12-06'
   }
 ];

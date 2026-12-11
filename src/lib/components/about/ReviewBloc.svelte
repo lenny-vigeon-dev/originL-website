@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import Title from './Title.svelte';
+  import Title from '$lib/components/ui/Title.svelte';
 
   interface ReviewInfo {
     content: string;

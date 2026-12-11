@@ -1,9 +1,8 @@
 <script lang="ts">
-  import PicText2 from '$lib/components/PicText2.svelte';
-  import Title from '$lib/components/Title.svelte';
-  import BasicContainer from '$lib/components/BasicContainer.svelte';
-  import ContactMail from '$lib/components/ContactMail.svelte';
-  import AboutValues from '$lib/components/AboutValues.svelte';
+  import AboutJourney from '$lib/components/about/AboutJourney.svelte';
+  import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
+  import ContactMail from '$lib/components/contact/ContactMail.svelte';
+  import AboutValues from '$lib/components/about/AboutValues.svelte';
 </script>
 
 <svelte:head>
@@ -46,49 +45,7 @@
     </header>
   </section>
 
-  <PicText2
-    left={true}
-    img_path="/laetitia.jpg"
-    img_alt="Laetitia Rizzello, réflexologue à Bussy-Saint-Georges"
-    background_color_img="var(--color5)"
-  >
-    <Title title="Mon parcours" position="center">
-      <div
-        class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_p+p]:mt-6"
-      >
-        <p>
-          Depuis aussi loin que je me souvienne, j’ai toujours ressenti
-          beaucoup d’empathie envers les personnes et les êtres vivants
-          en général.
-        </p>
-
-        <p>
-          Plus tard, je me suis intéressée aux méthodes naturelles,
-          car j’ai toujours eu plaisir à prendre soin de mon entourage.
-          L’équilibre et le bien-être ont progressivement pris
-          une place importante dans ma vie.
-        </p>
-
-        <p>
-          Cette sensibilité, mêlée à mon expérience personnelle,
-          m’a amenée à découvrir différentes techniques naturelles,
-          dont la réflexologie.
-        </p>
-
-        <p>
-          Après plus de trente ans en tant que salariée,
-          j’ai décidé de concrétiser cette passion et de m’engager
-          dans une nouvelle voie professionnelle.
-        </p>
-
-        <p>
-          Formée à l’École À Fleur de Peau à Paris et certifiée en 2024,
-          je souhaite aujourd’hui vous accompagner dans une démarche
-          de détente et de mieux-être au quotidien.
-        </p>
-      </div>
-    </Title>
-  </PicText2>
+  <AboutJourney />
 
   <AboutValues />
 
@@ -136,17 +93,18 @@
         src="/salle_reflexo.jpg"
         alt="La salle de consultation avec la table de massage"
         loading="lazy"
-        class="block aspect-[4/3] w-full min-w-0 rounded-[20px] object-cover"
+        class="block aspect-[4/3] w-full min-w-0 rounded-[24px] object-cover"
       />
     </div>
   </section>
 
   <div
-    class="w-full border-t border-[var(--color2)] [&_form]:rounded-[16px] [&_form]:border [&_form]:border-[var(--color2)] [&_form]:bg-[var(--color1)]"
+    class="w-full [&_form]:rounded-[16px] [&_form]:border [&_form]:border-[var(--color2)] [&_form]:bg-white"
   >
     <ContactMail
+      bgColor="var(--color1)"
       title="Mes coordonnées"
-      phoneNumber="+33 6 11 26 62 58"
+      phoneNumber="+33 7 87 42 93 12"
       email="reflexo.lr@gmail.com"
       address="44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600"
       openingHours="Le samedi de 9 heures à 17 heures"
