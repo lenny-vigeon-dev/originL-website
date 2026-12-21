@@ -28,7 +28,7 @@
     },
     {
       content:
-        "TOP ! je recommande. On m’a conseillé les services de Laetitia et je ne regrette pas. Très douce, a l’écoute, Laëtitia a su instauré un climat de confiance.",
+        "TOP ! je recommande. On m’a conseillé les services de Laetitia et je ne regrette pas. Très douce, a l’écoute, Laetitia a su instauré un climat de confiance.",
       author: 'Sandrine Ferreira'
     }
   ];
