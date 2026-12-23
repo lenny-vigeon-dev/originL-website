@@ -28,7 +28,7 @@
       </h1>
 
       <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
-        Les pieds, les mains, le visage ou les oreilles :
+        Les pieds, les mains ou les oreilles :
         chaque pratique propose une approche différente.
         Retrouvez ici une première présentation pour mieux
         comprendre ce que je vous propose.
@@ -36,7 +36,7 @@
     </header>
 
     <div
-      class="mt-10 grid grid-cols-1 items-stretch gap-6 min-[801px]:grid-cols-2 min-[1401px]:grid-cols-3"
+      class="mt-10 grid grid-cols-1 items-stretch gap-6 min-[801px]:grid-cols-2"
     >
       {#each practices as practice (practice.id)}
         <a

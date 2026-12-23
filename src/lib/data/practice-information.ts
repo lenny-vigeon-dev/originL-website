@@ -2,9 +2,7 @@ export type PracticeId =
   | 'plantaire'
   | 'palmaire'
   | 'auriculaire'
-  | 'faciale'
-  | 'massage'
-  | 'tonification-visage';
+  | 'massage';
 
 export interface PracticeQuestion {
   question: string;
@@ -155,46 +153,6 @@ export const practiceInformation: readonly [
     ]
   },
   {
-    id: 'faciale',
-    label: 'Réflexologie faciale',
-    title: 'Réflexologie faciale',
-    image: '/reflexo_faciale.jpg',
-    imageAlt: 'Séance de réflexologie faciale',
-    introduction: [
-      'La réflexologie faciale est une méthode développée dans les années 1980 par le professeur Bui Quoc Chau.',
-      'Elle se pratique généralement à l’aide d’un stylet, un instrument à bout rond, mais il est possible d’alterner avec des techniques manuelles.',
-      'Cette pratique repose sur une stimulation sensorielle du visage et s’inscrit dans une démarche de détente et de bien-être.'
-    ],
-    inSession: [
-      'La réflexologie faciale se pratique allongé(e) sur la table de massage, le visage démaquillé de préférence.',
-      'Elle est réalisée à l’aide d’un stylet à bout rond, en alternance possible avec des techniques manuelles. Les gestes sont adaptés à votre sensibilité.',
-      'Elle peut être pratiquée seule ou associée à d’autres pratiques au cours d’une même séance. Toute irritation, sensibilité ou intervention récente sur le visage doit être signalée au préalable.'
-    ],
-    pricingTitle: 'Séance de réflexologie faciale',
-    description:
-      'Un accompagnement personnalisé par la stimulation des zones réflexes du visage.',
-    price: 60,
-    duration: 60,
-    note: firstVisitNote,
-    questions: [
-      {
-        question: 'Quel matériel est utilisé ?',
-        answer:
-          'J’utilise un stylet à bout rond pour stimuler les zones du visage. Selon la séance, je peux également employer des techniques manuelles.'
-      },
-      {
-        question: 'Dois-je signaler une sensibilité du visage ?',
-        answer:
-          'Oui. Indiquez-moi toute irritation, blessure, sensibilité ou intervention récente avant la séance afin que nous puissions déterminer si elle peut être réalisée et adapter les zones travaillées.'
-      },
-      {
-        question: 'Puis-je demander une pression plus douce ?',
-        answer:
-          'Bien sûr. Vous pouvez me faire part de votre ressenti à tout moment. Les gestes sont ajustés à votre confort, et vous pouvez demander une pause.'
-      }
-    ]
-  },
-  {
     id: 'massage',
     label: 'Massage pieds ou mains',
     title: 'Massage plantaire ou palmaire',
@@ -230,59 +188,6 @@ export const practiceInformation: readonly [
         question: 'Dois-je me déshabiller ?',
         answer:
           'Non. Seules les zones massées doivent être accessibles. Prévoyez un pantalon facile à relever pour les pieds ou des manches permettant de dégager les poignets pour les mains.'
-      }
-    ]
-  },
-  {
-    id: 'tonification-visage',
-    label: 'Tonification du visage',
-    title: 'Tonification du visage',
-    image: '/tonification_visage.jpg',
-    imageAlt: 'Séance de stimulation du visage',
-
-    introduction: [
-      'La tonification du visage est une séance consacrée à la stimulation du visage, dans une recherche de tonus et de détente.',
-
-      'Les gestes sont adaptés à votre sensibilité. Ce moment permet de porter attention à une partie du corps que nous sollicitons chaque jour, à travers nos expressions et nos émotions.',
-
-      'Cette prestation s’adresse aux personnes qui souhaitent prendre un temps pour elles, avec une séance plus courte centrée sur le visage.'
-    ],
-
-    inSession: [
-      'La tonification du visage se pratique allongé(e) sur la table de massage, le visage démaquillé de préférence.',
-
-      'Elle associe des gestes de stimulation et de détente du visage, dont l’intensité est ajustée à votre ressenti.',
-
-      'Elle peut faire l’objet d’une séance courte dédiée, ou être intégrée à une séance associant d’autres pratiques. Toute sensibilité du visage doit être signalée au préalable.'
-    ],
-
-    pricingTitle: 'Séance de tonification du visage',
-    description:
-      'Une séance consacrée au visage, associant stimulation et détente.',
-    price: 40,
-    duration: 30,
-
-    questions: [
-      {
-        question: 'Combien de temps dure une séance ?',
-        answer:
-          'La séance de tonification du visage dure 30 minutes. Son tarif est de 40 €.'
-      },
-      {
-        question:
-          'Quelle est la différence avec la réflexologie faciale ?',
-        answer:
-          'La réflexologie faciale repose sur la stimulation de points et de zones réflexes du visage. La séance de tonification est une prestation spécifiquement consacrée au tonus et à la détente du visage. Nous pouvons en discuter ensemble pour choisir l’accompagnement qui correspond à vos attentes.'
-      },
-      {
-        question: 'Les gestes sont-ils appuyés ?',
-        answer:
-          'L’intensité est adaptée à votre sensibilité. Certains endroits peuvent être plus sensibles que d’autres : n’hésitez pas à me faire part de votre ressenti pendant la séance.'
-      },
-      {
-        question: 'Faut-il prévoir plusieurs séances ?',
-        answer:
-          'Vous pouvez réserver une séance ponctuelle. Si vous souhaitez poursuivre, nous pourrons en discuter selon vos attentes et votre ressenti, sans fixer à l’avance un nombre de séances.'
       }
     ]
   }
