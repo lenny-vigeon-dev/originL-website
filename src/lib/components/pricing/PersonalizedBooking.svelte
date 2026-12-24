@@ -14,21 +14,27 @@
   const steps: readonly BookingStep[] = [
     {
       number: '01',
-      title: 'Nous échangeons',
+      title: 'Un temps d’échange',
       description:
-        'Nous prenons le temps de parler de vos attentes, de votre ressenti et de votre confort.'
+        'Une séance commence par un temps d’échange au cours duquel nous ferons le point sur votre état général, vos attentes et les éventuelles tensions ou difficultés du moment.'
     },
     {
       number: '02',
-      title: 'Nous définissons la séance',
+      title: 'Votre installation',
       description:
-        'Je vous propose les techniques adaptées. Nous convenons ensemble du déroulement.'
+        'Vous êtes installé(e) en position allongée ou semi-allongée, selon vos besoins.'
     },
     {
       number: '03',
-      title: 'Nous ajustons',
+      title: 'La séance',
       description:
-        'Les gestes sont adaptés à vos sensations pendant la séance, puis nous faisons le point ensemble.'
+        'Le travail se fait principalement sur les pieds, à l’aide de pressions manuelles, de lissages et de mouvements adaptés. L’intensité et le rythme de la séance sont ajustés en fonction de vos besoins et de votre confort.'
+    },
+    {
+      number: '04',
+      title: 'Un temps de retour',
+      description:
+        'La séance se termine par un temps de retour, permettant d’échanger sur vos ressentis et de vous donner, si nécessaire, quelques conseils simples pour prolonger la détente au quotidien.'
     }
   ];
 </script>
@@ -50,13 +56,8 @@
       class:text-[1.75rem]={compact}
       class:text-[clamp(1.75rem,3vw,2.5rem)]={!compact}
     >
-      Une séance construite avec vous
+      Les étapes d’une séance
     </h2>
-
-    <p class="mt-4 text-lg leading-relaxed text-[var(--color4)]">
-      Vous n’avez pas besoin de savoir quelle pratique choisir.
-      Nous prenons cette décision ensemble, à partir de notre échange.
-    </p>
   </header>
 
   <ol
@@ -65,7 +66,7 @@
     class:gap-5={compact}
     class:mt-10={!compact}
     class:gap-8={!compact}
-    class:min-[901px]:grid-cols-3={!compact}
+    class:min-[901px]:grid-cols-2={!compact}
   >
     {#each steps as step (step.number)}
       <li class="flex min-w-0 items-start gap-4">

@@ -3,7 +3,7 @@
   import InfoPageSection from '$lib/components/practices/InfoPageSection.svelte';
   import PricePicText from '$lib/components/pricing/PricePicText.svelte';
   import InfoPageQA from '$lib/components/practices/InfoPageQA.svelte';
-  import QAQuestion from '$lib/components/faq/QAQuestion.svelte';
+  import FAQAccordion from '$lib/components/faq/FAQAccordion.svelte';
   import Tile from '$lib/components/ui/Tile.svelte';
   import Title from '$lib/components/ui/Title.svelte';
 
@@ -43,10 +43,10 @@
   </PricePicText>
 </Tile>
 
-<InfoPageQA title="Questions fréquentes">
+<InfoPageQA title="Besoin d'informations complémentaires ?">
   {#each practice.questions as item (item.question)}
-    <QAQuestion question={item.question}>
+    <FAQAccordion question={item.question}>
       <p>{item.answer}</p>
-    </QAQuestion>
+    </FAQAccordion>
   {/each}
 </InfoPageQA>

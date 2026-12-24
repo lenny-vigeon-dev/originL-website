@@ -24,34 +24,28 @@
       class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_p+p]:mt-6"
     >
       <p>
-        Depuis aussi loin que je me souvienne, j’ai toujours ressenti
-        beaucoup d’empathie envers les personnes et les êtres vivants
-        en général.
+        Écouter, comprendre et aider les autres à se sentir mieux
+        ont toujours été des valeurs importantes pour moi. Curieuse
+        de la psychologie humaine et attentive aux liens entre le corps
+        et l’esprit, je me suis progressivement tournée vers les approches
+        naturelles du bien-être.
       </p>
 
       <p>
-        Plus tard, je me suis intéressée aux méthodes naturelles,
-        car j’ai toujours eu plaisir à prendre soin de mon entourage.
-        L’équilibre et le bien-être ont progressivement pris
-        une place importante dans ma vie.
+        J’ai décidé de concrétiser cette vocation en me formant
+        à la réflexologie auprès de l’École À Fleur de Peau,
+        dans le cadre d’une formation RNCP.
       </p>
 
       <p>
-        Cette sensibilité, mêlée à mon expérience personnelle,
-        m’a amenée à découvrir différentes techniques naturelles,
-        dont la réflexologie.
+        Je poursuis aujourd’hui mes recherches et mes apprentissages
+        autour de différentes méthodes traditionnelles chinoises.
       </p>
 
       <p>
-        Après plus de trente ans en tant que salariée,
-        j’ai décidé de concrétiser cette passion et de m’engager
-        dans une nouvelle voie professionnelle.
-      </p>
-
-      <p>
-        Formée à l’École À Fleur de Peau à Paris et certifiée en 2024,
-        je souhaite aujourd’hui vous accompagner dans une démarche
-        de détente et de mieux-être au quotidien.
+        Mon souhait est de proposer un accompagnement personnalisé
+        fondé sur l’écoute, la bienveillance et une approche globale
+        de la personne.
       </p>
     </div>
 

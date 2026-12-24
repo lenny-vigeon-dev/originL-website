@@ -2,6 +2,7 @@
   import type { PracticeInformation } from '$lib/data/practice-information';
   import PricingIntro from '$lib/components/pricing/PricingIntro.svelte';
   import PersonalizedBooking from '$lib/components/pricing/PersonalizedBooking.svelte';
+  import SessionCommitments from '$lib/components/pricing/SessionCommitments.svelte';
 
   interface Props {
     practices: readonly PracticeInformation[];
@@ -80,6 +81,10 @@
       <PricingIntro>
         <PersonalizedBooking compact />
       </PricingIntro>
+    </div>
+
+    <div class="mt-14 min-[901px]:mt-16">
+      <SessionCommitments />
     </div>
 
     <footer

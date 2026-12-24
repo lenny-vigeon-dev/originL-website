@@ -3,11 +3,11 @@
   import Title from '$lib/components/ui/Title.svelte';
   import Tile from '$lib/components/ui/Tile.svelte';
   import ContactInfo from '$lib/components/contact/ContactInfo.svelte';
-  import AboutJourney from '$lib/components/about/AboutJourney.svelte';
   import Footer from '$lib/components/layout/Footer.svelte';
   import ReviewBloc from '$lib/components/about/ReviewBloc.svelte';
-  import StylisedA from '$lib/components/ui/StylisedA.svelte';
   import SmartImg from '$lib/components/ui/SmartImg.svelte';
+  import PicText2 from '$lib/components/ui/PicText2.svelte';
+  import StylisedA from '$lib/components/ui/StylisedA.svelte';
   import { addOnScreenTrigger } from '$lib/fadein';
   import { jsScrollControl } from '$lib/scrollControl';
 
@@ -82,11 +82,75 @@
   </div>
 
   <div class="page-content relative z-10 bg-[var(--color1)]">
-    <div data-fade-in>
-      <AboutJourney title="Qui suis-je ?">
-        <StylisedA href="/about">Lire plus</StylisedA>
-      </AboutJourney>
-    </div>
+    <section data-fade-in>
+      <PicText2
+        img_path="/reflexologie.jpg"
+        img_alt="Pressions sur les zones réflexes du pied lors d’une séance de réflexologie"
+      >
+        <Title title="Qu’est-ce que la réflexologie ?" position="center">
+          <div
+            class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_p+p]:mt-6"
+          >
+            <p>
+              La réflexologie est une technique manuelle de bien-être
+              qui consiste à exercer des pressions ciblées sur différentes
+              zones réflexes du corps, que l’on peut retrouver au niveau
+              des pieds, des mains, mais également au niveau des oreilles
+              et du visage.
+            </p>
+
+            <p>
+              Selon les principes de la réflexologie, ces zones sont
+              associées aux différentes parties du corps.
+            </p>
+
+            <p>
+              En stimulant ces points par des pressions, des massages
+              et des mouvements adaptés, la réflexologie favorise la détente,
+              aide à relâcher les tensions et contribue à un meilleur
+              équilibre général.
+            </p>
+          </div>
+
+          <div class="mt-8">
+            <StylisedA href="/practices">Découvrez mes pratiques</StylisedA>
+          </div>
+        </Title>
+      </PicText2>
+    </section>
+
+    <section data-fade-in>
+      <PicText2
+        left={false}
+        img_path="/bienfaits.jpg"
+        img_alt="Femme s’étirant face à une fenêtre baignée de soleil"
+        background_color_img="var(--color5)"
+        background_color_content="var(--color5)"
+      >
+        <Title title="Quels sont les bienfaits de la réflexologie ?" position="center">
+          <div
+            class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_ul]:my-6 [&_ul]:list-disc [&_ul]:pl-8 [&_ul]:text-[var(--color4)] [&_li]:text-[1.5rem] [&_li]:leading-relaxed [&_li+li]:mt-2"
+          >
+            <p>
+              La réflexologie accompagne votre bien-être au quotidien
+              en vous aidant à :
+            </p>
+
+            <ul>
+              <li>Favoriser la détente et le lâcher-prise</li>
+              <li>Apaiser les tensions liées au stress</li>
+              <li>Retrouver une sensation de légèreté et d’harmonie</li>
+              <li>Renouer avec vos sensations pour mieux habiter votre corps</li>
+            </ul>
+
+            <p>
+              Chaque séance est avant tout une parenthèse privilégiée
+              pour prendre soin de vous.
+            </p>
+          </div>
+        </Title>
+      </PicText2>
+    </section>
 
     <ReviewBloc {reviews} />
 

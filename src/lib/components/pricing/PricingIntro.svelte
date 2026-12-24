@@ -30,17 +30,6 @@
       >
         Un accompagnement à votre rythme
       </h2>
-
-      <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
-        Chaque séance commence par un échange.
-        Nous choisissons ensemble les pratiques et les gestes
-        qui correspondent à vos attentes du moment.
-      </p>
-
-      <p class="mt-4 text-xl leading-relaxed text-[var(--color4)]">
-        Que vous veniez pour une pause ou pour un accompagnement régulier,
-        nous prenons le temps de trouver ce qui vous convient.
-      </p>
     </header>
 
     {#if children}

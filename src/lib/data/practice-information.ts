@@ -40,9 +40,10 @@ export const practiceInformation: readonly [
     image: '/reflexo_plantaire.jpg',
     imageAlt: 'Stimulation des zones réflexes du pied',
     introduction: [
-      'La réflexologie plantaire consiste en la stimulation de points et zones réflexes situés sur l’ensemble du pied.',
-      'Elle induit une relaxation profonde et permettrait ainsi de réduire les effets de l’anxiété.',
-      'Elle s’intègre également très bien dans les approches visant à aider les personnes qui éprouvent des tensions importantes.'
+      'La réflexologie plantaire est une technique manuelle qui consiste à stimuler des zones réflexes situées sur les pieds, en lien avec les différentes parties du corps.',
+      'Cette pratique favorise une profonde détente et peut contribuer à apaiser les tensions, à réduire le stress et à atténuer les effets liés à l’anxiété.',
+      'Elle s’intègre naturellement dans une démarche de bien-être et peut accompagner les personnes qui ressentent une fatigue, une charge mentale importante ou des tensions physiques et émotionnelles.',
+      'Chaque séance est adaptée à vos besoins et à vos ressentis, dans un cadre bienveillant et respectueux. La réflexologie ne se substitue pas à un suivi médical ni à un traitement prescrit.'
     ],
     inSession: [
       'La réflexologie plantaire se pratique pieds nus, allongé(e) sur la table de massage, avec un coussin sous la tête et les genoux et une couverture à disposition.',

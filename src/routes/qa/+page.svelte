@@ -72,6 +72,95 @@
           <h2
             class="m-0 mb-6 font-[family-name:var(--font-title)] text-[2rem] leading-tight font-bold text-[var(--color4)]"
           >
+            Découvrir la réflexologie
+          </h2>
+
+          <div class="flex flex-col gap-4">
+            <FAQAccordion question="À qui s’adresse la réflexologie ?">
+              <p>
+                La réflexologie est une pratique manuelle de bien-être
+                qui consiste à exercer des pressions ciblées sur des zones
+                réflexes, principalement situées sur les pieds.
+              </p>
+
+              <p>
+                C’est une approche douce et naturelle qui s’adresse
+                à tous les âges de la vie, du nourrisson au senior,
+                en passant par l’enfant, l’adolescent, l’adulte actif
+                ou le sportif.
+              </p>
+
+              <p>
+                Chaque séance est entièrement adaptée à votre sensibilité
+                et à vos besoins du moment, que vous souhaitiez :
+              </p>
+
+              <ul class="my-4 list-disc pl-6 [&_li+li]:mt-1">
+                <li>Gérer le stress, l’anxiété ou la fatigue passagère</li>
+                <li>Améliorer la qualité de votre sommeil et retrouver de l’énergie</li>
+                <li>Apaiser certaines tensions physiques ou émotionnelles</li>
+                <li>Vous accorder simplement une pause préventive de détente et de bien-être</li>
+              </ul>
+
+              <p>
+                Le réflexologue accompagne la personne dans un moment
+                de détente et de relâchement, sans se substituer
+                à un professionnel de santé ni à un traitement médical.
+              </p>
+
+              <p>
+                La réflexologie est avant tout une pratique complémentaire
+                de bien-être : elle ne permet pas d’établir un diagnostic
+                médical, et son efficacité thérapeutique spécifique reste
+                discutée au regard des données scientifiques disponibles.
+              </p>
+            </FAQAccordion>
+
+            <FAQAccordion question="Quelles sont les contre-indications ?">
+              <p>
+                Bien que la réflexologie soit une pratique douce, certaines
+                situations nécessitent de reporter la séance ou de demander
+                l’accord préalable de votre médecin.
+              </p>
+
+              <p>La séance doit être reportée en cas de :</p>
+
+              <ul class="my-4 list-disc pl-6 [&_li+li]:mt-1">
+                <li>Troubles circulatoires graves ou récents : phlébite, thrombose</li>
+                <li>
+                  Traumatisme récent au niveau de la zone travaillée : entorse,
+                  fracture, plaie ouverte, brûlure ou infection cutanée
+                </li>
+                <li>
+                  État infectieux aigu : forte fièvre, infection ou inflammation
+                  importante en cours
+                </li>
+                <li>Trois premiers mois de grossesse (par principe de précaution)</li>
+              </ul>
+
+              <p>Un avis médical préalable est recommandé en cas de :</p>
+
+              <ul class="my-4 list-disc pl-6 [&_li+li]:mt-1">
+                <li>Troubles cardiaques importants ou non stabilisés</li>
+                <li>Diabète sévère ou traitement anticoagulant lourd</li>
+                <li>
+                  Maladie grave ou suivi oncologique en cours, afin d’adapter
+                  la séance en toute sécurité
+                </li>
+              </ul>
+
+              <p>
+                <strong>Note importante :</strong> la réflexologie est une pratique
+                de bien-être et de relaxation. Elle ne se substitue en aucun cas
+                à un suivi médical, à un diagnostic ou à un traitement prescrit
+                par un professionnel de santé.
+              </p>
+            </FAQAccordion>
+          </div>
+
+          <h2
+            class="m-0 mt-12 mb-6 font-[family-name:var(--font-title)] text-[2rem] leading-tight font-bold text-[var(--color4)]"
+          >
             Avant votre visite
           </h2>
 
