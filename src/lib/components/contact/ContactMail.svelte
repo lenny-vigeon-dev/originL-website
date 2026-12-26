@@ -15,7 +15,7 @@
 
   let {
     title = 'Contact et accès',
-    address = '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600',
+    address = 'Bussy-Saint-Georges 77600',
     phoneNumber = '+33 7 87 42 93 12',
     email = 'reflexo.lr@gmail.com',
     openingHours = 'Le samedi de 9 heures à 17 heures',

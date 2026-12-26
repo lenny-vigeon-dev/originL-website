@@ -256,8 +256,7 @@
 
             <FAQAccordion question="Où se trouve le cabinet ?">
               <p>
-                Le cabinet se situe au 44 Bis Avenue du Clos
-                saint Georges, à Bussy-Saint-Georges, 77600.
+                Le cabinet se situe à Bussy-Saint-Georges, 77600.
               </p>
 
               <p>
