@@ -22,7 +22,7 @@ description: Full content of the practices landing page (intro, clickable practi
   class="box-border w-full bg-[var(--color1)] px-6 py-12 min-[901px]:px-12 min-[901px]:py-16"
 >
   <div class="mx-auto w-full max-w-[1280px]">
-    <header class="mx-auto max-w-[850px] text-center">
+    <header class="text-center">
       <p
         class="m-0 mb-4 text-base tracking-[0.12em] text-[var(--color4)] uppercase"
       >
@@ -35,7 +35,7 @@ description: Full content of the practices landing page (intro, clickable practi
         Mes pratiques
       </h1>
 
-      <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
+      <p class="mx-auto mt-6 max-w-[850px] text-xl leading-relaxed text-[var(--color4)]">
         Les pieds, les mains ou les oreilles :
         chaque méthode est une approche différente.
         <br>
@@ -43,7 +43,7 @@ description: Full content of the practices landing page (intro, clickable practi
         que je peux être amenée à vous proposer.
       </p>
 
-      <p class="mt-6 text-[1.875rem] leading-snug font-bold text-[var(--color4)]">
+      <p class="mt-6 min-[901px]:-mx-8 text-[1.875rem] leading-snug text-balance font-bold text-[var(--color4)]">
         La réflexologie ne se substitue pas à un suivi médical
         ni à un traitement prescrit.
       </p>
