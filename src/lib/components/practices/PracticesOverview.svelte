@@ -43,7 +43,7 @@ description: Full content of the practices landing page (intro, clickable practi
         que je peux être amenée à vous proposer.
       </p>
 
-      <p class="mt-4 text-xl leading-relaxed font-bold text-[var(--color4)]">
+      <p class="mt-6 text-[1.875rem] leading-snug font-bold text-[var(--color4)]">
         La réflexologie ne se substitue pas à un suivi médical
         ni à un traitement prescrit.
       </p>
