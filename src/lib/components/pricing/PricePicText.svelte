@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
+  import Photo from '$lib/components/ui/Photo.svelte';
   import PersonalizedSessionCard from './PersonalizedSessionCard.svelte';
 
   interface Props {
@@ -33,12 +34,7 @@
       class="min-w-0 flex-1 p-8 min-[1001px]:p-20"
       style:background-color={background_color_img}
     >
-      <img
-        src={img_path}
-        alt={img_alt}
-        loading="lazy"
-        class="block h-full w-full object-cover"
-      />
+      <Photo src={img_path} alt={img_alt} loading="lazy" />
     </div>
   {/if}
 

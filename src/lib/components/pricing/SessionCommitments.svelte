@@ -1,4 +1,6 @@
 <script lang="ts">
+  import Photo from '$lib/components/ui/Photo.svelte';
+
   interface Props {
     imageSrc?: string;
     imageAlt?: string;
@@ -68,14 +70,11 @@
     </aside>
   </div>
 
-  <figure
-    class="m-0 min-w-0 overflow-hidden rounded-[24px] border border-[var(--color2)] bg-[var(--color5)] min-[1001px]:order-first"
-  >
-    <img
-      src={imageSrc}
-      alt={imageAlt}
-      loading="lazy"
-      class="block aspect-[4/3] w-full object-cover min-[1001px]:aspect-square"
-    />
-  </figure>
+  <Photo
+    src={imageSrc}
+    alt={imageAlt}
+    ratio="1/1"
+    loading="lazy"
+    class="min-[1001px]:order-first"
+  />
 </div>

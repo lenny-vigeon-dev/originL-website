@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Photo from '$lib/components/ui/Photo.svelte';
   import AboutJourney from '$lib/components/about/AboutJourney.svelte';
   import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
   import ContactMail from '$lib/components/contact/ContactMail.svelte';
@@ -89,11 +90,11 @@
         </a>
       </div>
 
-      <img
+      <Photo
         src="/salle_reflexo.jpg"
         alt="La salle de consultation avec la table de massage"
+        ratio="4/3"
         loading="lazy"
-        class="block aspect-[4/3] w-full min-w-0 rounded-[24px] object-cover"
       />
     </div>
   </section>

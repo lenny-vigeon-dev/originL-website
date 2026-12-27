@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Photo from '$lib/components/ui/Photo.svelte';
   import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
   import PricingOfferCard from '$lib/components/pricing/PricingOfferCard.svelte';
   import SendMail from '$lib/components/contact/SendMail.svelte';
@@ -60,11 +61,13 @@
           class="grid grid-cols-1 items-start gap-8 min-[1001px]:grid-cols-[0.85fr_1.15fr] min-[1001px]:gap-12"
         >
           <div class="min-w-0">
-            <img
+            <Photo
               src="/laetitia.jpg"
               alt="Laetitia Rizzello, réflexologue à Bussy-Saint-Georges"
+              ratio="4/3"
+              position="center 30%"
               loading="lazy"
-              class="mb-8 hidden aspect-[4/3] w-full rounded-[24px] border border-[var(--color2)] object-cover object-[center_30%] min-[1001px]:block"
+              class="mb-8 hidden min-[1001px]:block"
             />
 
             <header class="text-center min-[1001px]:text-left">

@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
+  import Photo from '$lib/components/ui/Photo.svelte';
 
   interface Props {
     title: string;
@@ -48,10 +49,6 @@
       {/if}
     </div>
 
-    <img
-      src={imageSrc}
-      alt={imageAlt}
-      class="block aspect-[28/17] w-[575px] min-w-0 object-cover object-center"
-    />
+    <Photo src={imageSrc} alt={imageAlt} ratio="3/2" width="575px" />
   </div>
 </section>
