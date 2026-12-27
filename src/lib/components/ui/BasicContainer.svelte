@@ -1,3 +1,10 @@
+<!--
+---
+component: BasicContainer
+category: container
+description: Scrollable page wrapper that centers the content and adds the footer, which can be hidden. Use as the outer element of a page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import Footer from '$lib/components/layout/Footer.svelte';

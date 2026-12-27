@@ -1,3 +1,10 @@
+<!--
+---
+component: AboutValues
+category: section
+description: Three numbered cards presenting the values behind the sessions, under a heading. Text is fixed in the file. Use on the about page.
+---
+-->
 <script lang="ts">
   interface Value {
     id: string;

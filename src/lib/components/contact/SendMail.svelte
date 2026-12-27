@@ -1,3 +1,10 @@
+<!--
+---
+component: SendMail
+category: input
+description: Contact form (name, email, message) that posts to the contact API, with spam trap, privacy notice and success or error message. Use to let visitors write a message.
+---
+-->
 <script lang="ts">
   let isSubmitting = $state(false);
   let status = $state<'idle' | 'success' | 'error'>('idle');

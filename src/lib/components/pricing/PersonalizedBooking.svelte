@@ -1,3 +1,10 @@
+<!--
+---
+component: PersonalizedBooking
+category: list
+description: Bordered card with the four numbered steps of a session, in a normal or compact layout. Use to explain how a session unfolds.
+---
+-->
 <script lang="ts">
   interface Props {
     compact?: boolean;

@@ -1,3 +1,10 @@
+<!--
+---
+component: InfoPageSection
+category: section
+description: Page opening with an h1 title and text beside a photo, and an optional call-to-action link. Use at the top of an information page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import Photo from '$lib/components/ui/Photo.svelte';

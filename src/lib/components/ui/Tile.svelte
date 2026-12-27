@@ -1,3 +1,10 @@
+<!--
+---
+component: Tile
+category: container
+description: Full-width band with a background color and centered, padded content. Use as the base of a page section; use FramedPanel for a light panel with a darker frame.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
 

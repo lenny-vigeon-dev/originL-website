@@ -1,3 +1,10 @@
+<!--
+---
+component: PricingIntro
+category: section
+description: Heading about how a session unfolds, with free content below it and a photo of the consultation room beside it. Use to introduce the session steps.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import Photo from '$lib/components/ui/Photo.svelte';

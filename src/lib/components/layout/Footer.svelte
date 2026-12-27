@@ -1,3 +1,10 @@
+<!--
+---
+component: Footer
+category: navigation
+description: Page footer listing the links to the legal documents. Already included in BasicContainer; add it directly only on pages that do not use it.
+---
+-->
 <script lang="ts">
   import { legalDocuments } from '$lib/data/legal-documents';
 </script>

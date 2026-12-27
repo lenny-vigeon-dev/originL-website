@@ -1,3 +1,10 @@
+<!--
+---
+component: Title
+category: container
+description: Section with a large h2 title, aligned left, center or right, above its content. Use to introduce a titled block of a page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
 

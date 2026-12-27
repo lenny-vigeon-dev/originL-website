@@ -1,3 +1,10 @@
+<!--
+---
+component: ContactMail
+category: section
+description: Contact block with phone, email, address and opening hours beside the message form. Use as the full contact section of a page; use SendMail for the form alone.
+---
+-->
 <script lang="ts">
   import Tile from '$lib/components/ui/Tile.svelte';
   import Title from '$lib/components/ui/Title.svelte';

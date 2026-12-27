@@ -1,3 +1,10 @@
+<!--
+---
+component: ContactInfo
+category: summary
+description: Centered label with its value shown as a link. Use for one contact detail such as phone, email or address.
+---
+-->
 <script lang="ts">
   interface Props {
     title: string;

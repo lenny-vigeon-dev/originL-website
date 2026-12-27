@@ -1,3 +1,10 @@
+<!--
+---
+component: PicText2
+category: container
+description: Two-column row with a photo on one side and free content on the other, stacked on mobile. Use to illustrate a block of text; the photo side can be swapped.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import Photo, { type PhotoOptions } from '$lib/components/ui/Photo.svelte';

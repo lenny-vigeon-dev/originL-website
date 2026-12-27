@@ -1,3 +1,10 @@
+<!--
+---
+component: FAQAccordion
+category: disclosure
+description: One question that expands to show its answer when clicked. Use for each entry of a list of questions.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
 

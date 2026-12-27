@@ -1,3 +1,10 @@
+<!--
+---
+component: PricingOfferCard
+category: summary
+description: Card for one pricing offer with its price, format, features, note and booking link. Use in a grid of offers.
+---
+-->
 <script lang="ts">
   import type { PricingOffer } from '$lib/data/pricing-offers';
 

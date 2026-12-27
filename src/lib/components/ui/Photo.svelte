@@ -1,3 +1,10 @@
+<!--
+---
+component: Photo
+category: media
+description: Standalone photo with rounded corners and a thin border, in its natural shape by default, with crop, fit, position, width and zoom options. Use for any photo that is not a link.
+---
+-->
 <script lang="ts" module>
   export interface PhotoOptions {
     /** Frame shape, e.g. "4/3". Defaults to the photo's own shape, uncropped. */

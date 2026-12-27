@@ -1,3 +1,10 @@
+<!--
+---
+component: PersonalizedSessionCard
+category: summary
+description: Bordered card explaining that a practice can be part of a personalized session. Use on practice pages below the session description.
+---
+-->
 <section
   class="box-border w-full rounded-[20px] border border-[var(--color2)] bg-[var(--color5)] p-6 min-[801px]:p-8"
 >

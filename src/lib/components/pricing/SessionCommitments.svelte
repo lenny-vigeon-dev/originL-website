@@ -1,3 +1,10 @@
+<!--
+---
+component: SessionCommitments
+category: section
+description: List of the practitioner's commitments and medical disclaimer beside a photo. Text is fixed in the file. Use to explain what a session offers and its limits.
+---
+-->
 <script lang="ts">
   import Photo from '$lib/components/ui/Photo.svelte';
 

@@ -1,3 +1,10 @@
+<!--
+---
+component: PracticesOverview
+category: section
+description: Full content of the practices landing page (intro, clickable practice cards, session steps, commitments, booking link). Use only from the practices route.
+---
+-->
 <script lang="ts">
   import type { PracticeInformation } from '$lib/data/practice-information';
   import PricingIntro from '$lib/components/pricing/PricingIntro.svelte';
