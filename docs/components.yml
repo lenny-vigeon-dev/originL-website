@@ -114,4 +114,4 @@
     description: "Bordered card explaining that a practice can be part of a personalized session. Use on practice pages below the session description."
   - component: "PricingOfferCard"
     path: "src/lib/components/pricing/PricingOfferCard.svelte"
-    description: "Card for one pricing offer with its price, format, features, note and booking link. Use in a grid of offers."
+    description: "Card for one pricing offer with its price, duration, features, notes and booking link. Use in a grid of offers."
