@@ -1,3 +1,10 @@
+<!--
+---
+component: AboutJourney
+category: section
+description: Laetitia's portrait beside the story of her career, with an optional slot below the text for a link. Use to introduce her on the home or about page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import PicText2 from '$lib/components/ui/PicText2.svelte';

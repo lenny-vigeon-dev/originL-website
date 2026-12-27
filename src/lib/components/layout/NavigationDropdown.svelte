@@ -1,3 +1,10 @@
+<!--
+---
+component: NavigationDropdown
+category: navigation
+description: Mobile menu panel listing the site links and the booking button, shown while the burger menu is open. Use only inside Header.
+---
+-->
 <script lang="ts">
   import StylisedA from '$lib/components/ui/StylisedA.svelte';
   import { page } from '$app/state';

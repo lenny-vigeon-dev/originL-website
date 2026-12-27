@@ -1,3 +1,10 @@
+<!--
+---
+component: ReviewBloc
+category: section
+description: Carousel of client reviews with previous and next buttons and automatic rotation. Use to show a list of testimonials.
+---
+-->
 <script lang="ts">
   import { onMount } from 'svelte';
   import Title from '$lib/components/ui/Title.svelte';

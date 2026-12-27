@@ -1,3 +1,10 @@
+<!--
+---
+component: StylisedA
+category: action
+description: Link styled as a filled button. Use for a short call to action to another page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
 

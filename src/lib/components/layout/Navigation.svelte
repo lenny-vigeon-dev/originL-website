@@ -1,3 +1,10 @@
+<!--
+---
+component: Navigation
+category: navigation
+description: Desktop menu with active link, submenus and booking button, plus the burger button that toggles the mobile menu. Use only inside Header.
+---
+-->
 <script lang="ts">
   import { onMount } from 'svelte';
   import { page } from '$app/state';

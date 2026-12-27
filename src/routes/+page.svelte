@@ -12,7 +12,7 @@
   import { jsScrollControl } from '$lib/scrollControl';
 
   const address =
-    '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600';
+    'Bussy-Saint-Georges 77600';
 
   const mapsHref =
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
@@ -77,7 +77,7 @@
     </h1>
 
     <h2 class="text-[2rem] text-[var(--color1)] min-[801px]:text-[4rem]">
-      Réflexologue  
+      Réflexologue
     </h2>
   </div>
 
@@ -132,21 +132,25 @@
             class="w-full [&_p]:m-0 [&_p]:text-[1.5rem] [&_p]:leading-relaxed [&_ul]:my-6 [&_ul]:list-disc [&_ul]:pl-8 [&_ul]:text-[var(--color4)] [&_li]:text-[1.5rem] [&_li]:leading-relaxed [&_li+li]:mt-2"
           >
             <p>
-              La réflexologie accompagne votre bien-être au quotidien
-              en vous aidant à :
+              La réflexologie accompagne notre bien-être au quotidien,
+              elle peut notamment :
             </p>
 
             <ul>
-              <li>Favoriser la détente et le lâcher-prise</li>
               <li>Apaiser les tensions liées au stress</li>
-              <li>Retrouver une sensation de légèreté et d’harmonie</li>
-              <li>Renouer avec vos sensations pour mieux habiter votre corps</li>
+              <li>Favoriser la détente et le lâcher-prise</li>
+              <li>Apporter une sensation de légèreté et d’harmonie</li>
+              <li>Aider à renouer avec ses sensations</li>
             </ul>
 
             <p>
-              Chaque séance est avant tout une parenthèse privilégiée
-              pour prendre soin de vous.
+              Chaque séance est avant tout un moment privilégié
+              pour se recentrer sur soi.
             </p>
+          </div>
+
+          <div class="mt-8">
+            <StylisedA href="/qa">En savoir plus</StylisedA>
           </div>
         </Title>
       </PicText2>
@@ -162,11 +166,18 @@
           <div class="flex-1">
             <Title title="Où me trouver ?" position="center">
               <div class="flex flex-col items-center gap-[1em]">
+                <p class="text-center">
+                  Je vous accueille sur rendez-vous dans une salle dédiée
+                  à mon domicile situé à Bussy-Saint-Georges (77).
+                </p>
+
                 <ContactInfo
                   title="Adresse :"
                   content={address}
                   href={mapsHref}
                 />
+
+                <StylisedA href="/reservation">Prendre Rdv</StylisedA>
               </div>
             </Title>
           </div>

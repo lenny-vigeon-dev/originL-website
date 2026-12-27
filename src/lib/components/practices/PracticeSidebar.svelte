@@ -1,3 +1,10 @@
+<!--
+---
+component: PracticeSidebar
+category: navigation
+description: Collapsible side menu listing the practices, with the current one highlighted. Use on the practices pages.
+---
+-->
 <script lang="ts">
   import type { PracticeInformation } from '$lib/data/practice-information';
 

@@ -1,3 +1,10 @@
+<!--
+---
+component: ContactMail
+category: section
+description: Contact block with phone, email, address and opening hours beside the message form. Use as the full contact section of a page; use SendMail for the form alone.
+---
+-->
 <script lang="ts">
   import Tile from '$lib/components/ui/Tile.svelte';
   import Title from '$lib/components/ui/Title.svelte';
@@ -15,7 +22,7 @@
 
   let {
     title = 'Contact et accès',
-    address = '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600',
+    address = 'Bussy-Saint-Georges 77600',
     phoneNumber = '+33 7 87 42 93 12',
     email = 'reflexo.lr@gmail.com',
     openingHours = 'Le samedi de 9 heures à 17 heures',
