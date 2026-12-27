@@ -1,3 +1,10 @@
+<!--
+---
+component: CookieModal
+category: feedback
+description: Cookie notice bar shown until the visitor accepts it, then hidden for a year. Rendered once by the root layout.
+---
+-->
 <script lang="ts">
   import Cookies from 'js-cookie';
   import { onMount } from 'svelte';

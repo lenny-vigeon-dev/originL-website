@@ -1,3 +1,10 @@
+<!--
+---
+component: PricingOfferCard
+category: summary
+description: Card for one pricing offer with its price, duration, features, notes and booking link. Use in a grid of offers.
+---
+-->
 <script lang="ts">
   import type { PricingOffer } from '$lib/data/pricing-offers';
 
@@ -14,11 +21,7 @@
     maximumFractionDigits: 2
   });
 
-  let priceLabel = $derived(
-    offer.price === null
-      ? 'Sur demande'
-      : priceFormatter.format(offer.price)
-  );
+  let priceLabel = $derived(priceFormatter.format(offer.price));
 </script>
 
 <article
@@ -30,41 +33,39 @@
     {offer.title}
   </h3>
 
-  <p class="mt-4 text-lg leading-relaxed text-[var(--color4)]">
-    {offer.description}
-  </p>
-
   <div class="mt-6 border-y border-[var(--color2)] py-5">
     <p
       class="text-[2.25rem] leading-tight font-semibold text-[var(--color4)]"
     >
       {priceLabel}
 
-      {#if offer.price !== null}
-        <span class="text-base font-normal">
-          {offer.priceUnit}
-        </span>
-      {/if}
+      <span class="text-base font-normal">
+        {offer.priceUnit}
+      </span>
     </p>
 
-    <p class="mt-3 text-lg leading-relaxed text-[var(--color4)]">
-      {offer.format}
-    </p>
+    {#if offer.format}
+      <p class="mt-3 text-lg leading-relaxed text-[var(--color4)]">
+        {offer.format}
+      </p>
+    {/if}
   </div>
 
-  <ul
-    class="m-0 mt-6 list-disc space-y-3 pl-5 text-lg leading-relaxed text-[var(--color4)]"
-  >
-    {#each offer.features as feature (feature)}
-      <li>{feature}</li>
-    {/each}
-  </ul>
-
-  {#if offer.note}
-    <p class="mt-5 text-base leading-relaxed text-[var(--color4)]">
-      {offer.note}
-    </p>
+  {#if offer.features.length > 0}
+    <ul
+      class="m-0 mt-6 list-disc space-y-3 pl-5 text-lg leading-relaxed text-[var(--color4)]"
+    >
+      {#each offer.features as feature (feature)}
+        <li>{feature}</li>
+      {/each}
+    </ul>
   {/if}
+
+  {#each offer.notes as note (note)}
+    <p class="mt-5 text-lg leading-relaxed text-[var(--color4)]">
+      {note}
+    </p>
+  {/each}
 
   <div class="mt-auto pt-7">
     <a

@@ -1,5 +1,13 @@
+<!--
+---
+component: InfoPageSection
+category: section
+description: Page opening with an h1 title and text beside a photo, and an optional call-to-action link. Use at the top of an information page.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
+  import Photo from '$lib/components/ui/Photo.svelte';
 
   interface Props {
     title: string;
@@ -22,7 +30,7 @@
 
 <section class="box-border w-full bg-[var(--color1)]">
   <div
-    class="mx-auto grid w-full max-w-[1400px] box-border grid-cols-1 items-center gap-8 px-6 py-10 min-[901px]:grid-cols-[1.1fr_1fr] min-[901px]:gap-[clamp(2rem,7vw,6rem)] min-[901px]:px-12"
+    class="mx-auto grid w-full  box-border grid-cols-1 items-center gap-8 px-6 py-10 min-[901px]:grid-cols-[1.1fr_1fr] min-[901px]:gap-[clamp(2rem,7vw,6rem)] min-[901px]:px-12"
   >
     <div class="min-w-0">
       <h1
@@ -48,10 +56,6 @@
       {/if}
     </div>
 
-    <img
-      src={imageSrc}
-      alt={imageAlt}
-      class="block aspect-[28/17] w-full min-w-0 object-cover object-center"
-    />
+    <Photo src={imageSrc} alt={imageAlt} ratio="3/2" width="575px" />
   </div>
 </section>

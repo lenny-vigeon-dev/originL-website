@@ -13,7 +13,7 @@
   />
 </svelte:head>
 
-<BasicContainer>
+<BasicContainer showFooter={false}>
   <section
     class="box-border w-full bg-[var(--color1)] px-6 py-12 min-[901px]:px-12 min-[901px]:py-16"
   >
@@ -203,6 +203,7 @@
               <p>
                 La durée dépend de la prestation choisie :
                 elle est indiquée sur la page des tarifs.
+                Une séance de réflexologie plantaire dure 60 minutes.
                 Prévoyez environ 20 minutes supplémentaires
                 pour l’installation et les échanges.
               </p>
@@ -220,6 +221,14 @@
                 >
                   Consulter les prestations et tarifs
                 </a>
+              </p>
+            </FAQAccordion>
+
+            <FAQAccordion question="À quelle fréquence prendre rendez-vous ?">
+              <p>
+                La fréquence dépend de vos attentes et de votre ressenti.
+                Nous pourrons en discuter ensemble afin de déterminer
+                un rythme adapté à votre situation.
               </p>
             </FAQAccordion>
 
@@ -256,8 +265,7 @@
 
             <FAQAccordion question="Où se trouve le cabinet ?">
               <p>
-                Le cabinet se situe au 44 Bis Avenue du Clos
-                saint Georges, à Bussy-Saint-Georges, 77600.
+                Le cabinet se situe à Bussy-Saint-Georges, 77600.
               </p>
 
               <p>
@@ -272,6 +280,38 @@
                 >
                   Voir les informations d’accès
                 </a>
+              </p>
+            </FAQAccordion>
+          </div>
+
+          <h2
+            class="m-0 mt-12 mb-6 font-[family-name:var(--font-title)] text-[2rem] leading-tight font-bold text-[var(--color4)]"
+          >
+            Massage plantaire ou palmaire
+          </h2>
+
+          <div class="flex flex-col gap-4">
+            <FAQAccordion question="Quelle différence avec la réflexologie ?">
+              <p>
+                Ce massage est centré sur des gestes de détente des pieds
+                ou des mains. La réflexologie repose plus spécifiquement
+                sur la stimulation de points et de zones réflexes.
+              </p>
+            </FAQAccordion>
+
+            <FAQAccordion question="Puis-je choisir la zone massée ?">
+              <p>
+                Oui. Vous pouvez choisir un massage des pieds ou des mains
+                et préciser votre préférence au moment de la réservation.
+              </p>
+            </FAQAccordion>
+
+            <FAQAccordion question="Dois-je me déshabiller ?">
+              <p>
+                Non. Seules les zones massées doivent être accessibles.
+                Prévoyez un pantalon facile à relever pour les pieds
+                ou des manches permettant de dégager les poignets
+                pour les mains.
               </p>
             </FAQAccordion>
           </div>

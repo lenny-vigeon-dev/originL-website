@@ -9,6 +9,11 @@ export interface PracticeQuestion {
   answer: string;
 }
 
+export interface PracticeHighlight {
+  lead: string;
+  text: string;
+}
+
 export interface PracticeInformation {
   id: PracticeId;
   label: string;
@@ -16,8 +21,12 @@ export interface PracticeInformation {
   image: string;
   imageAlt: string;
   introduction: readonly string[];
+  /** Key message shown in its own section below the introduction. */
+  highlight?: PracticeHighlight;
   /** Informations générales sur la pratique telle qu’elle est intégrée à une séance personnalisée. */
   inSession: readonly string[];
+  /** Show the personalised session card (link to the pricing page). */
+  showPersonalizedCard: boolean;
   pricingTitle: string;
   description: string;
   price: number;
@@ -42,14 +51,15 @@ export const practiceInformation: readonly [
     introduction: [
       'La réflexologie plantaire est une technique manuelle qui consiste à stimuler des zones réflexes situées sur les pieds, en lien avec les différentes parties du corps.',
       'Cette pratique favorise une profonde détente et peut contribuer à apaiser les tensions, à réduire le stress et à atténuer les effets liés à l’anxiété.',
-      'Elle s’intègre naturellement dans une démarche de bien-être et peut accompagner les personnes qui ressentent une fatigue, une charge mentale importante ou des tensions physiques et émotionnelles.',
-      'Chaque séance est adaptée à vos besoins et à vos ressentis, dans un cadre bienveillant et respectueux. La réflexologie ne se substitue pas à un suivi médical ni à un traitement prescrit.'
+      'Elle s’intègre naturellement dans une démarche de bien-être, notamment pour les personnes qui ressentent de la fatigue, une charge mentale importante ou encore des tensions physiques.',
+      'Cette pratique propice au relâchement peut également aider à apaiser les tensions émotionnelles.'
     ],
-    inSession: [
-      'La réflexologie plantaire se pratique pieds nus, allongé(e) sur la table de massage, avec un coussin sous la tête et les genoux et une couverture à disposition.',
-      'Elle est réalisée à mains nues, par des pressions sur les points et zones réflexes de l’ensemble du pied. Les zones travaillées sont choisies en fonction de nos échanges et des sensibilités repérées.',
-      'Selon vos besoins, elle peut occuper toute la séance ou être associée à d’autres pratiques. Les pressions sont toujours adaptées à votre ressenti.'
-    ],
+    highlight: {
+      lead: 'La réflexologie plantaire est la méthode majoritairement utilisée au cours de mes séances.',
+      text: 'Mais il existe d’autres méthodes que je vous présente sur ce site, qui peuvent s’avérer mieux adaptées à la situation de certaines personnes.'
+    },
+    inSession: [],
+    showPersonalizedCard: false,
     pricingTitle: 'Séance de réflexologie plantaire',
     description:
       'Un accompagnement personnalisé par la stimulation des points et zones réflexes du pied.',
@@ -89,6 +99,7 @@ export const practiceInformation: readonly [
       'Elle est réalisée à mains nues, par des pressions sur les points et zones réflexes des mains, adaptées à votre sensibilité.',
       'Facile d’accès, elle s’associe aisément à d’autres pratiques au cours d’une même séance, ou peut remplacer la réflexologie plantaire lorsque les pieds ne peuvent pas être travaillés.'
     ],
+    showPersonalizedCard: true,
     pricingTitle: 'Séance de réflexologie palmaire',
     description:
       'Un accompagnement personnalisé par la stimulation des points et zones réflexes des mains.',
@@ -122,13 +133,15 @@ export const practiceInformation: readonly [
     introduction: [
       'La réflexologie auriculaire consiste en la stimulation de points et zones réflexes situés sur l’oreille, réalisée à l’aide d’un stylet.',
       'Elle se pratique à l’aide d’un stylet à bout rond et sans aiguille : il ne s’agit pas d’acupuncture.',
-      'Cette pratique s’inscrit dans une démarche de détente et de bien-être. Des gestes d’autostimulation peuvent être expliqués lors de la séance.'
+      'Cette pratique qui s’inscrit dans une démarche de bien-être peut vous être proposée suivant le bilan préalablement établi. Des gestes d’autostimulation peuvent être expliqués lors de la séance.',
+      'Chaque séance est adaptée à vos besoins.'
     ],
     inSession: [
       'La réflexologie auriculaire se pratique les oreilles dégagées. Pensez à retirer vos boucles d’oreilles et, si besoin, à attacher vos cheveux.',
       'Elle est réalisée à l’aide d’un stylet à bout rond, sans aiguille, sur les points et zones réflexes de l’oreille. La pression est adaptée à votre sensibilité.',
       'Courte et précise, elle vient souvent compléter d’autres pratiques au cours d’une séance. Lorsque c’est adapté, des gestes simples d’autostimulation peuvent vous être expliqués pour les reproduire chez vous.'
     ],
+    showPersonalizedCard: true,
     pricingTitle: 'Séance de réflexologie auriculaire',
     description:
       'Une séance consacrée à la stimulation des points et zones réflexes de l’oreille.',
@@ -166,30 +179,14 @@ export const practiceInformation: readonly [
     ],
     inSession: [
       'Le massage se pratique sur les pieds ou sur les mains, selon votre préférence. Seules les zones massées sont découvertes, vous restez habillé(e).',
-      'Il repose sur des gestes enveloppants de détente, sans recherche de points réflexes. La pression est ajustée à votre confort.',
-      'Il peut être proposé seul, comme une parenthèse de relaxation, ou venir compléter une séance de réflexologie.'
+      'Il repose sur des gestes enveloppants de détente, sans recherche de points réflexes. La pression est ajustée à votre confort. Il peut être proposé seul, pour profiter d’un moment relaxant, ou venir compléter une séance de réflexologie.'
     ],
+    showPersonalizedCard: false,
     pricingTitle: 'Massage plantaire ou palmaire « Bien-être »',
     description:
       'Une pause détente consacrée aux pieds ou aux mains, selon votre préférence.',
     price: 50,
     duration: 45,
-    questions: [
-      {
-        question: 'Quelle différence avec la réflexologie ?',
-        answer:
-          'Ce massage est centré sur des gestes de détente des pieds ou des mains. La réflexologie repose plus spécifiquement sur la stimulation de points et de zones réflexes.'
-      },
-      {
-        question: 'Puis-je choisir la zone massée ?',
-        answer:
-          'Oui. Vous pouvez choisir un massage des pieds ou des mains et préciser votre préférence au moment de la réservation.'
-      },
-      {
-        question: 'Dois-je me déshabiller ?',
-        answer:
-          'Non. Seules les zones massées doivent être accessibles. Prévoyez un pantalon facile à relever pour les pieds ou des manches permettant de dégager les poignets pour les mains.'
-      }
-    ]
+    questions: []
   }
 ];

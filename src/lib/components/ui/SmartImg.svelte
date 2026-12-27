@@ -1,3 +1,10 @@
+<!--
+---
+component: SmartImg
+category: media
+description: Image that shows a light version first, then swaps in heavier versions once loaded. Use for large images such as a page background.
+---
+-->
 <script lang="ts">
   import { onMount } from 'svelte';
   import type { HTMLImgAttributes } from 'svelte/elements';

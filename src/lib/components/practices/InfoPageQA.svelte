@@ -1,3 +1,10 @@
+<!--
+---
+component: InfoPageQA
+category: section
+description: Titled page section that stacks its content in a column. Use to group FAQAccordion entries under a heading.
+---
+-->
 <script lang="ts">
   import type { Snippet } from 'svelte';
 

@@ -1,3 +1,10 @@
+<!--
+---
+component: SendMail
+category: input
+description: Contact form (name, email, message) that posts to the contact API, with spam trap, privacy notice and success or error message. Use to let visitors write a message.
+---
+-->
 <script lang="ts">
   let isSubmitting = $state(false);
   let status = $state<'idle' | 'success' | 'error'>('idle');
@@ -98,6 +105,15 @@
         />
       </label>
     </div>
+
+    <p class="mt-4 text-base leading-relaxed text-[var(--color4)]">
+      Vos informations servent uniquement à répondre à votre demande.
+      Consultez la
+      <a
+        href="/legal/confidentialite"
+        class="text-base underline underline-offset-4"
+      >politique de confidentialité</a>.
+    </p>
 
     <button
       type="submit"

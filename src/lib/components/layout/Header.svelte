@@ -1,3 +1,10 @@
+<!--
+---
+component: Header
+category: navigation
+description: Site header with the logo, the site name and the main menu for desktop and mobile. Rendered once by the root layout.
+---
+-->
 <script lang="ts">
   import logo from '$lib/images/logo.svg';
   import Navigation from '$lib/components/layout/Navigation.svelte';

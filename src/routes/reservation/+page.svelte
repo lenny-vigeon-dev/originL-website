@@ -9,7 +9,7 @@
     'https://calendly.com/jpj220603/30min?background_color=f0e4c6&text_color=756436&primary_color=a6935f';
 
   const address =
-    '44 Bis Avenue du Clos saint Georges, Bussy-Saint-Georges 77600';
+    'Bussy-Saint-Georges 77600';
   const phoneNumber = '+33 7 87 42 93 12';
   const email = 'reflexo.lr@gmail.com';
   const openingHours = 'Le samedi de 9 heures à 17 heures';
@@ -74,13 +74,13 @@
               content={address}
               href={mapsHref}
             />
-            
+
             <ContactInfo
               title="Horaires :"
               content={openingHours}
               href={mapsHref}
             />
-            
+
           </div>
         </Title>
       </div>

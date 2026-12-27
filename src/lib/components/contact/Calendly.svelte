@@ -1,3 +1,10 @@
+<!--
+---
+component: Calendly
+category: embed
+description: Calendly booking calendar loaded from a URL, with an error message and a link to open it in a new tab. Use wherever visitors book online.
+---
+-->
 <script module lang="ts">
   interface CalendlyOptions {
     url: string;

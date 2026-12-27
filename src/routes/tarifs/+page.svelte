@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Photo from '$lib/components/ui/Photo.svelte';
   import BasicContainer from '$lib/components/ui/BasicContainer.svelte';
   import PricingOfferCard from '$lib/components/pricing/PricingOfferCard.svelte';
   import SendMail from '$lib/components/contact/SendMail.svelte';
@@ -10,7 +11,7 @@
 
   <meta
     name="description"
-    content="Découvrez les séances personnalisées, les forfaits et la formule mensuelle proposés par Laetitia Rizzello."
+    content="Découvrez les tarifs des séances de réflexologie et des massages plantaires ou palmaires proposés par Laetitia Rizzello."
   />
 </svelte:head>
 
@@ -24,7 +25,7 @@
           <p
             class="m-0 mb-4 text-base tracking-[0.12em] text-[var(--color4)] uppercase"
           >
-            Séances et forfaits
+            Mes séances
           </p>
 
           <h1
@@ -35,15 +36,14 @@
           </h1>
 
           <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
-            Une séance ponctuelle, un parcours de plusieurs rendez-vous
-            ou un moment régulier : choisissez la formule qui vous convient.
+            Choisissez la séance qui vous convient.
             <a href="/practices" class="text-[length:inherit] underline underline-offset-4">Découvrez le déroulement d’une séance</a>
-            dans la page « Mes pratiques ».
+            dans la page «&nbsp;Mes&nbsp;pratiques&nbsp;».
           </p>
         </header>
 
         <div
-          class="grid grid-cols-1 items-stretch gap-6 min-[801px]:grid-cols-2"
+          class="grid grid-cols-1 items-stretch gap-6 min-[1001px]:grid-cols-3"
         >
           {#each pricingOffers as offer (offer.id)}
             <PricingOfferCard {offer} />
@@ -60,11 +60,13 @@
           class="grid grid-cols-1 items-start gap-8 min-[1001px]:grid-cols-[0.85fr_1.15fr] min-[1001px]:gap-12"
         >
           <div class="min-w-0">
-            <img
+            <Photo
               src="/laetitia.jpg"
               alt="Laetitia Rizzello, réflexologue à Bussy-Saint-Georges"
+              ratio="4/3"
+              position="center 30%"
               loading="lazy"
-              class="mb-8 hidden aspect-[4/3] w-full rounded-[24px] border border-[var(--color2)] object-cover object-[center_30%] min-[1001px]:block"
+              class="mb-8 hidden min-[1001px]:block"
             />
 
             <header class="text-center min-[1001px]:text-left">
@@ -72,18 +74,16 @@
                 id="pricing-contact-title"
                 class="m-0 font-[family-name:var(--font-title)] text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold text-[var(--color4)]"
               >
-                Parlons de votre accompagnement
+                À propos de votre rendez-vous
               </h2>
 
               <p class="mt-5 text-xl leading-relaxed text-[var(--color4)]">
-                Vous souhaitez connaître les modalités d’un forfait
-                ou de la formule mensuelle ?
-                Indiquez la formule qui vous intéresse dans votre message.
-              </p>
-
-              <p class="mt-4 text-xl leading-relaxed text-[var(--color4)]">
-                Si vous hésitez, vous pouvez simplement me faire part
-                de vos attentes. Nous prendrons le temps d’en discuter.
+                N’hésitez pas à me contacter par email ou par téléphone
+                si vous n’avez pas pu trouver les réponses à vos questions
+                sur la page
+                <a href="/qa" class="text-[length:inherit] underline underline-offset-4">«&nbsp;FAQ&nbsp;»</a>.
+                Sur cette page vous pouvez retrouver les questions
+                les plus fréquentes.
               </p>
             </header>
           </div>

@@ -1,3 +1,10 @@
+<!--
+---
+component: PracticesOverview
+category: section
+description: Full content of the practices landing page (intro, clickable practice cards, session steps, commitments, booking link). Use only from the practices route.
+---
+-->
 <script lang="ts">
   import type { PracticeInformation } from '$lib/data/practice-information';
   import PricingIntro from '$lib/components/pricing/PricingIntro.svelte';
@@ -15,7 +22,7 @@
   class="box-border w-full bg-[var(--color1)] px-6 py-12 min-[901px]:px-12 min-[901px]:py-16"
 >
   <div class="mx-auto w-full max-w-[1280px]">
-    <header class="mx-auto max-w-[850px] text-center">
+    <header class="text-center">
       <p
         class="m-0 mb-4 text-base tracking-[0.12em] text-[var(--color4)] uppercase"
       >
@@ -28,11 +35,17 @@
         Mes pratiques
       </h1>
 
-      <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
+      <p class="mx-auto mt-6 max-w-[850px] text-xl leading-relaxed text-[var(--color4)]">
         Les pieds, les mains ou les oreilles :
-        chaque pratique propose une approche différente.
-        Retrouvez ici une première présentation pour mieux
-        comprendre ce que je vous propose.
+        chaque méthode est une approche différente.
+        <br>
+        Retrouvez ici une présentation des méthodes
+        que je peux être amenée à vous proposer.
+      </p>
+
+      <p class="mt-6 min-[901px]:-mx-8 text-[1.875rem] leading-snug text-balance font-bold text-[var(--color4)]">
+        La réflexologie ne se substitue pas à un suivi médical
+        ni à un traitement prescrit.
       </p>
     </header>
 
