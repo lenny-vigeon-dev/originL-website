@@ -22,7 +22,7 @@
 
 <section class="box-border w-full bg-[var(--color1)]">
   <div
-    class="mx-auto grid w-full max-w-[1400px] box-border grid-cols-1 items-center gap-8 px-6 py-10 min-[901px]:grid-cols-[1.1fr_1fr] min-[901px]:gap-[clamp(2rem,7vw,6rem)] min-[901px]:px-12"
+    class="mx-auto grid w-full  box-border grid-cols-1 items-center gap-8 px-6 py-10 min-[901px]:grid-cols-[1.1fr_1fr] min-[901px]:gap-[clamp(2rem,7vw,6rem)] min-[901px]:px-12"
   >
     <div class="min-w-0">
       <h1
@@ -51,7 +51,7 @@
     <img
       src={imageSrc}
       alt={imageAlt}
-      class="block aspect-[28/17] w-full min-w-0 object-cover object-center"
+      class="block aspect-[28/17] w-[575px] min-w-0 object-cover object-center"
     />
   </div>
 </section>

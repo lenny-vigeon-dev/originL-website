@@ -30,9 +30,15 @@
 
       <p class="mt-6 text-xl leading-relaxed text-[var(--color4)]">
         Les pieds, les mains ou les oreilles :
-        chaque pratique propose une approche différente.
-        Retrouvez ici une première présentation pour mieux
-        comprendre ce que je vous propose.
+        chaque méthode est une approche différente.
+        <br>
+        Retrouvez ici une présentation des méthodes
+        que je peux être amenée à vous proposer.
+      </p>
+
+      <p class="mt-4 text-xl leading-relaxed font-bold text-[var(--color4)]">
+        La réflexologie ne se substitue pas à un suivi médical
+        ni à un traitement prescrit.
       </p>
     </header>
 

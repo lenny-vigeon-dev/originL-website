@@ -3,10 +3,12 @@
   import Footer from '$lib/components/layout/Footer.svelte';
 
   interface Props {
+    /** Hide only where the legal links stay reachable another way. */
+    showFooter?: boolean;
     children?: Snippet;
   }
 
-  let { children }: Props = $props();
+  let { showFooter = true, children }: Props = $props();
 </script>
 
 <div
@@ -14,6 +16,8 @@
 >
   <div class="flex w-full min-w-0 flex-col items-center">
     {@render children?.()}
-    <Footer />
+    {#if showFooter}
+      <Footer />
+    {/if}
   </div>
 </div>

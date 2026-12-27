@@ -99,6 +99,15 @@
       </label>
     </div>
 
+    <p class="mt-4 text-base leading-relaxed text-[var(--color4)]">
+      Vos informations servent uniquement à répondre à votre demande.
+      Consultez la
+      <a
+        href="/legal/confidentialite"
+        class="text-base underline underline-offset-4"
+      >politique de confidentialité</a>.
+    </p>
+
     <button
       type="submit"
       disabled={isSubmitting}
